@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-label="Fretes e situações das entregas da demo do ARA 501">
+<rect width="820" height="460" fill="#f4ecd9"/>
+<text x="40" y="48" font-family="Georgia,serif" font-size="26" fill="#3d2c17">ARA 501 — Logística &amp; Entregas</text>
+<text x="40" y="74" font-family="Georgia,serif" font-size="14" fill="#7a6547">Frete por entrega (tabela do usuário) · cor = situação · dados fictícios da demo</text>
+<text x="40" y="118" font-family="Georgia,serif" font-size="15" fill="#3d2c17">E-101 · Marina Alves</text>
+<rect x="270" y="104" width="380" height="16" rx="4" fill="#e7dcc0"/>
+<rect x="270" y="104" width="118" height="16" rx="4" fill="#2e7d5b"/>
+<text x="662" y="118" font-family="Georgia,serif" font-size="13" fill="#2e7d5b">R$ 21,00 · entregue</text>
+<text x="40" y="156" font-family="Georgia,serif" font-size="15" fill="#3d2c17">E-102 · Padaria Trigo</text>
+<rect x="270" y="142" width="380" height="16" rx="4" fill="#e7dcc0"/>
+<rect x="270" y="142" width="235" height="16" rx="4" fill="#c26d1b"/>
+<text x="662" y="156" font-family="Georgia,serif" font-size="13" fill="#c26d1b">R$ 41,60 · c/ atraso</text>
+<text x="40" y="194" font-family="Georgia,serif" font-size="15" fill="#3d2c17">E-103 · Carlos Mota</text>
+<rect x="270" y="180" width="380" height="16" rx="4" fill="#e7dcc0"/>
+<rect x="270" y="180" width="151" height="16" rx="4" fill="#b58900"/>
+<text x="662" y="194" font-family="Georgia,serif" font-size="13" fill="#b58900">R$ 26,70 · em rota</text>
+<text x="40" y="232" font-family="Georgia,serif" font-size="15" fill="#3d2c17">E-104 · Loja Flor</text>
+<rect x="270" y="218" width="380" height="16" rx="4" fill="#e7dcc0"/>
+<rect x="270" y="218" width="156" height="16" rx="4" fill="#38618c"/>
+<text x="662" y="232" font-family="Georgia,serif" font-size="13" fill="#38618c">R$ 27,60 · pendente</text>
+<text x="40" y="270" font-family="Georgia,serif" font-size="15" fill="#3d2c17">E-105 · Ana Beatriz</text>
+<rect x="270" y="256" width="380" height="16" rx="4" fill="#e7dcc0"/>
+<rect x="270" y="256" width="160" height="16" rx="4" fill="#b03a2e"/>
+<text x="662" y="270" font-family="Georgia,serif" font-size="13" fill="#b03a2e">R$ 28,40 · atrasada</text>
+<text x="40" y="308" font-family="Georgia,serif" font-size="15" fill="#3d2c17">E-106 · Oficina do Rui</text>
+<rect x="270" y="294" width="380" height="16" rx="4" fill="#e7dcc0"/>
+<rect x="270" y="294" width="380" height="16" rx="4" fill="#38618c"/>
+<text x="662" y="308" font-family="Georgia,serif" font-size="13" fill="#38618c">R$ 67,10 · pendente</text>
+<text x="40" y="342" font-family="Georgia,serif" font-size="16" fill="#3d2c17">Resumo do dia: 2 entregues de 6 (33.3%) · 2 com atraso · frete total R$ 212,40 · rota de 50.5 km</text>
+<text x="40" y="440" font-family="Georgia,serif" font-size="12" fill="#8a7a5c">Sem rastreio nem mapa externo. Gráfico gerado pelo próprio ARA 501 (comando grafico).</text>
+</svg>
